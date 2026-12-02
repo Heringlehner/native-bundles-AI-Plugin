@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "native-bundles": {
+      "type": "http",
+      "url": "https://native-bundles.heringlehner.com/mcp"
+    }
+  }
+}

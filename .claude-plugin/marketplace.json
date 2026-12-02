@@ -1,0 +1,15 @@
+{
+  "name": "native-bundles",
+  "description": "The Native Bundles plugin: run the Native Bundles Shopify app from Claude and build custom bundle elements in your theme.",
+  "owner": {
+    "name": "Native Bundles",
+    "email": "support@heringlehner.com"
+  },
+  "plugins": [
+    {
+      "name": "native-bundles",
+      "source": "./native-bundles",
+      "description": "Run the Native Bundles Shopify app from Claude: set up and change bundles, tier discounts, free gifts, upsells and sales, and build matching elements that look native in a copy of your theme."
+    }
+  ]
+}
