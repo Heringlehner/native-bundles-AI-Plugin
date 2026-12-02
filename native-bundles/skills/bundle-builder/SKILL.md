@@ -115,9 +115,8 @@ line at the start of your messages, e.g. "Step 5 of 10: theme analysis".
 ### Step 1: Connect
 
 Start with a short note, once, in at most three sentences: how well the element turns out depends on the
-AI model and can vary from chat to chat, so the merchant should use the most capable model their plan
-offers (in Claude the newest Opus model, in ChatGPT the strongest model with extended thinking) and check
-everything in the preview before publishing. The discounts themselves are calculated by the app and do
+AI model and can vary from chat to chat, so the merchant should use the most capable Claude model their
+plan offers (the newest Opus model) and check everything in the preview before publishing. The discounts themselves are calculated by the app and do
 not depend on the AI. If anything gets stuck, the Native Bundles support team replies quickly and helps
 with the setup. Then go on without dwelling on it.
 
@@ -127,9 +126,8 @@ Two connections are needed, both in a desktop browser:
    connect it (Claude: Customize → Connectors → Native Bundles → Connect), enter their store, and click
    "Allow" on the page that opens in their Shopify admin. Then call `get_overview` again: it names the
    store and shows which functions are active.
-2. **Shopify** (for the theme): Claude: Shopify connector, claude.ai/directory/connectors/shopify;
-   ChatGPT: Shopify plugin, chatgpt.com/plugins/shopify (the merchant types `@Shopify` when it does not
-   respond). The merchant approves access in the Shopify admin, including write access.
+2. **Shopify** (for the theme): Shopify's connector, claude.ai/directory/connectors/shopify. The merchant
+   approves access in the Shopify admin, including write access.
 
 Check that both reach **the same store**. If not, help them fix it first.
 
