@@ -1,7 +1,7 @@
 {
   "name": "native-bundles",
   "displayName": "Native Bundles",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Run the Native Bundles Shopify app from Claude: set up and change bundles, tier discounts, free gifts, upsells and sales, and build matching elements that look native in a copy of your theme.",
   "author": {
     "name": "Native Bundles"
@@ -14,5 +14,8 @@
     "upsell",
     "theme"
   ],
-  "repository": "https://github.com/Heringlehner/native-bundles-AI-Plugin"
+  "repository": "https://github.com/Heringlehner/native-bundles-AI-Plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.heringlehner.com/privacy-policy",
+  "documentationUrl": "https://github.com/Heringlehner/native-bundles-AI-Plugin"
 }

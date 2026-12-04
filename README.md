@@ -36,3 +36,7 @@ Claude Code:
 
 Questions or stuck? The Native Bundles team replies quickly and helps you with the setup: **Support** in
 the app, or support@heringlehner.com.
+
+## License
+
+Proprietary, see [LICENSE](LICENSE). Free to use as a client for the Native Bundles Shopify app.

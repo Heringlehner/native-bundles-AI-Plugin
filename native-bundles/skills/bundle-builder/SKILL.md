@@ -121,18 +121,34 @@ everything in the preview before publishing. The discounts themselves are calcul
 not depend on the AI. If anything gets stuck, the Native Bundles support team replies quickly and helps
 with the setup. Then go on without dwelling on it.
 
-Two connections are needed, both in a desktop browser:
+Two connections are needed, both made by the merchant in a desktop browser. **Check them yourself
+before anything else**; never assume they work.
 
-1. **Native Bundles**: call `get_overview`. If the tools are missing or ask to connect, have the merchant
-   connect it (Claude: Customize → Connectors → Native Bundles → Connect; ChatGPT: connect the Native
-   Bundles plugin where it is installed), enter their store, and click
-   "Allow" on the page that opens in their Shopify admin. Then call `get_overview` again: it names the
-   store and shows which functions are active.
-2. **Shopify** (for the theme): Claude: Shopify connector, claude.ai/directory/connectors/shopify;
-   ChatGPT: Shopify plugin, chatgpt.com/plugins/shopify (the merchant types `@Shopify` when it does not
-   respond). The merchant approves access in the Shopify admin, including write access.
+1. **Native Bundles**: call `get_overview`.
+   - It answers with the store and its functions: connected. Go on.
+   - The tools are missing, or the call fails in any way (not connected, authorization needed, 401,
+     403, 502, timeout or any other error): the connection is not set up for this chat. Try once more at
+     most, then stop diagnosing and guide the merchant, one step per message:
+     1. In a desktop browser, open claude.ai → Customize → Connectors → **Native Bundles** → **Connect**.
+        If it already says "Connected", click **Disconnect** first, then **Connect**. (ChatGPT: open the
+        Native Bundles plugin in the plugin settings and connect it.)
+     2. On the page "Connect … to Native Bundles", enter the store and click **Allow** on the page that
+        opens in the Shopify admin.
+     3. Start a **new** chat or session: a connection made meanwhile often only reaches new chats.
+        Then call `get_overview` again.
+     Cloud or coding sessions cannot connect by themselves: the merchant always connects in the
+     claude.ai settings.
+   - The answer says the AI integration isn't available for this store, or there is no active plan:
+     tell the merchant in one sentence and give the support contact (see "Support") or the plan link
+     from the answer.
+2. **Shopify** (for the theme): make one read-only call with the Shopify connector, such as reading the
+   store's basic information. If it fails or is missing, guide the merchant the same way: Claude: Shopify
+   connector, claude.ai/directory/connectors/shopify; ChatGPT: Shopify plugin, chatgpt.com/plugins/shopify
+   (the merchant types `@Shopify` when it does not respond). The merchant approves access in the
+   Shopify admin, including write access.
 
-Check that both reach **the same store**. If not, help them fix it first.
+Check that both reach **the same store** (compare the store in `get_overview` with the Shopify
+connector's store). If not, help them fix it first.
 
 ### Step 2: Copy the live theme
 

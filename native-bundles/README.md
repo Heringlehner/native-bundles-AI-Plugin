@@ -40,3 +40,7 @@ in the app, or support@heringlehner.com.
 Results depend on the AI model and can vary between chats. Use the most capable model your plan offers
 and check every result in the theme preview before you publish. The discounts themselves are calculated
 by the Native Bundles app at checkout.
+
+## License
+
+Proprietary, see [LICENSE](LICENSE). Free to use as a client for the Native Bundles Shopify app.
